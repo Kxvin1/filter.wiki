@@ -78,3 +78,5 @@
 - The Map is interactive and can be fully controlled by the User, such as zooming in or out, and choosing between satellite or street view
 - On 'Your Businesses' and 'Search Results' the User can click on a "Recenter" button that will recenter the Map to it's original location
 - By clicking on a button that corresponds to a Business, the map will automatically zoom and pan to that Business
+- When on a Business details page, user can click on a "Get Directions" button that will redirect them to a page with a big Google map where they can input an origin location
+  - After inputting origin, the map will update to show long (by car) it takes to reach the business and how many miles from the origin
