@@ -1,4 +1,4 @@
-Schema of the PostgreSQL database
+## Schema of the PostgreSQL database
 
 ![DB Schema 2](https://i.imgur.com/2uGPGT5.png)
 
@@ -42,49 +42,57 @@ Schema of the PostgreSQL database
 | column names  | data type     | details|
 | ------------- |:-------------:| -----: |
 | id            | integer       | PK, not null |
-| first_name    | string(80)    |     not null |
-| last_name    | string(80)    |     not null |
-| address      | string(80)    |     nullable |
-| lat          | decimal       |     nullable |
-| lng          | decimal       |     nullable |
-| email         | string(3, 30)    | unique, not null |
+| username      | string(80)    |     not null |
+| email         | string(3, 30) | unique, not null |
 | hashedPassword| string.binary | unique, not null |
+| address      | string(80)     |     nullable |
+| lat          | decimal        |     nullable |
+| lng          | decimal        |     nullable |
 
 * username, `unique: true`
 * email, `unique: true`
 
 ***
 
-## `Spots table`
+## `Businesses table`
 | column names  | data type     | details|
 | ------------- |:-------------:| -----:|
 | id            | integer       | PK, not null |
-| userId        | integer       | foreign key |
+| user_id       | integer       | foreign key |
 | name          | string        |   not null |
-| description   | string        |   not null |
 | address       | string        |   not null |
+| zip           | string        |   not null |
 | city          | string        |   not null |
 | state         | string        |   not null |
 | country       | string        |   not null |
+| description   | string        |   not null |
+| phone_number  | string        |   not null |
 | lat           | decimal       |   not null |
 | lng           | decimal       |   not null |
 | price         | decimal       |   not null |
 
-* `userId` references `Users` table
+* `user_id` references `Users` table
 
 ***
 
-## `Bookings table`
+## `Business_Categories Join table`
 | column names  | data type     | details|
 | ------------- |:-------------:| -----:|
 | id            | integer       | PK, not null |
-| userId        | integer       | foreign key  |
-| spotId        | integer       | foreign key  |
-| check_in      | datetime      | not null  |
-| check_out     | datetime      | not null  |
+| business_id   | integer       | foreign key  |
+| category_id   | integer       | foreign key  |
 
-* `userId` references `Users` table
-* `spotId` references `Spots` table
+* `category_id` references `Categories` table
+* `business_id` references `Businesses` table
+
+***
+
+## `Categories table`
+| column names  | data type     | details|
+| ------------- |:-------------:| -----:|
+| id            | integer       | PK, not null |
+| category_name | string        | not null  |
+
 
 ***
 
@@ -92,15 +100,14 @@ Schema of the PostgreSQL database
 | column names  | data type     | details|
 | ------------- |:-------------:| -----:|
 | id            | integer       | PK, not null |
-| userId        | integer       | foreign key |
-| spotId        | integer       | foreign key |
-| comment       | string        |   not null |
-| cleanliness   | integer       |   not null |
-| location      | integer       |   not null |
-| value         | integer       |   not null |
+| user_id       | integer       | foreign key |
+| business_id   | integer       | foreign key |
+| review        | string        |   not null |
+| rating        | integer       |   not null |
 | date          | integer       |   not null |
-* `userId` references `Users` table
-* `spotId` references `Spots` table
+
+* `user_id` references `Users` table
+* `business_id` references `Businesses` table
 
 ***
 
@@ -108,18 +115,9 @@ Schema of the PostgreSQL database
 | column names  | data type     | details|
 | ------------- |:-------------:| -----:|
 | id            | integer       | PK, not null |
-| spotId        | integer       | foreign key  |
+| user_id       | integer       | foreign key  |
+| business_id   | integer       | foreign key  |
 | url           | string       | not null  |
 
-* `spotId` references `Spots` table
-
-***
-
-## `Wishlists table`
-| column names  | data type     | details|
-| ------------- |:-------------:| -----:|
-| id            | integer       | PK, not null |
-| userId        | integer       | foreign key  |
-| spotId       | integer       | foreign key  |
-* `userId` references `Users` table
-* `spotId` references `Spots` table
+* `user_id` references `Users` table
+* `business_id` references `Businesses` table
