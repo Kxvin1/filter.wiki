@@ -61,14 +61,14 @@
 # Bonus Features
 
 ## 5. Search for Businesses
-  - Search for Businesses by Category
+  - Search for Businesses by City and State
 
   - Google Maps API
     - When created each business will generate a view of the search results on Google maps
 
 ### Bonus
 - Clickable markers on the Google Map that will display the Businesses' price and on click open a small image component showing the Businesses' details
-- Search by City and State
+- Search by Category (unsure of what other categories it can be if the theme is 'Yelp for Coffee Shops')
 
 ***
 
