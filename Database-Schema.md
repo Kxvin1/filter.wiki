@@ -45,6 +45,7 @@
 | username      | string(80)    |     not null |
 | email         | string(3, 30) | unique, not null |
 | hashedPassword| string.binary | unique, not null |
+| role          | string(20)     | default = "member", not null|
 | address      | string(80)     |     nullable |
 | lat          | decimal        |     nullable |
 | lng          | decimal        |     nullable |
