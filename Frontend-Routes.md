@@ -2,7 +2,7 @@
 ## Home page
 
 ```
-Home Page: Show the Navigation Bar, a Search Bar, and the footer (no site functionality unless User is logged in)
+Home Page: Show the Navigation Bar, a Search Bar, the top 3-4 businesses, and the footer (no site functionality unless User is logged in)
 
 CRUD Functionality Here: 
   - Read: Search
