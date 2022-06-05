@@ -18,25 +18,18 @@ Layout example
 ## Single Business Page
 
 ```
-Create an Image, Read and Create, Update, and Delete Business Reviews
+Create/Read/Delete an Image, Create/Read/Update/Delete their Reviews
 
 CRUD Functionality Here: 
-  - Read: Specific Business
+  - Read: Business
   - Create/Read/Update/Delete: Review (if they are logged in and created it)
-  - Create: Image (if they are logged in)
+  - Create/Read/Delete: Image (if they are logged in and have sufficient privileges to delete business images)
+
+  - Create/Read/Update/Delete: Businesses (if they have sufficient privileges)
+    - Clicking Edit will redirect them to a page with forms to Update their Business Information
+    - Clicking Delete will popup a modal that will ask if they really want to delete their Business page 
+
   - Google Maps API
-```
-
-***
-
-## `/your-businesses`
-## The Logged In User's "Businesses" Page
-
-```
-User can Edit and Delete their Businesses. Shows a map of their Businesses. Users cannot view other profiles, which is why this page has no ID in the URL 
-
-CRUD Functionality Here: 
-  - Create/Read/Update/Delete: The User's Created Businesses
 ```
 
 ***
