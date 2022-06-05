@@ -1,5 +1,5 @@
 # Home Page
-### Note: Will have footer and maybe a Google Map of all the businesses in the middle of page
+### Note: Will have footer and maybe the top 3-4 businesses as squares in the middle of page
 ![Home](https://camo.githubusercontent.com/e6c716ade3e83fd6ce96eb94ba83f1a218316d75441b7428ebcaba9cc434edce/68747470733a2f2f692e696d6775722e636f6d2f457855687848412e6a706567)
 
 # Search Results Page
