@@ -1,4 +1,4 @@
-# List of features needed for the minimum viable product (MVP)
+# MVP (Minimum Viable Product)
 
 ## 1. New account creation, log in, log out, and demo login
 - Users can sign up, log in, and log out
@@ -58,6 +58,7 @@
 
 ***
 
+# Bonus Features
 
 ## 5. Search for Businesses
   - Search for Businesses by Category
