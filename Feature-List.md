@@ -57,6 +57,7 @@
 ### Bonus
 - S3 upload for Business images
 - While on a Business details page, when clicking on an image an image modal will pop up that contains all of that business's images
+- Default user is member and roles can only be changed in the seeder file. A future feature could be automatically making a user admin of a business page as soon as they make a page and not be a global admin. 
 
 ***
 
