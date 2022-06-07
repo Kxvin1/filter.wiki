@@ -1,6 +1,6 @@
 ## Schema of the PostgreSQL database
 
-![DB Schema 2](https://i.imgur.com/lDMHRyh.png)
+![DB Schema 2](https://i.imgur.com/u8F9GJR.png)
 
 ***
 
