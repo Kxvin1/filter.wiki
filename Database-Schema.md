@@ -66,7 +66,7 @@
 | phone_number  | string        |   not null |
 | lat           | decimal       |   not null |
 | lng           | decimal       |   not null |
-| price         | decimal       |   not null |
+| price         | decimal       |   nullable |
 
 * `user_id` references `Users` table
 
