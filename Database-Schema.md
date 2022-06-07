@@ -59,11 +59,10 @@
 | user_id       | integer       | foreign key |
 | name          | string        |   not null |
 | address       | string        |   not null |
-| zip           | string        |   not null |
+| zipcode       | string        |   not null |
 | city          | string        |   not null |
 | state         | string        |   not null |
 | country       | string        |   not null |
-| description   | string        |   not null |
 | phone_number  | string        |   not null |
 | lat           | decimal       |   not null |
 | lng           | decimal       |   not null |
