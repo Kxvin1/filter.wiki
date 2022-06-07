@@ -2,7 +2,7 @@
 
 This will be based off of [Yelp](https://yelp.com/).
 
-Inspired by Yelp, Filter is a single page app which publish crowd-sourced reviews about coffee shop businesses. Users can interact with the webapp via searching for coffee shop business, or writing reviews on a business page.
+Inspired by Yelp, Filter is a single page app which publish crowd-sourced reviews about coffee shop businesses. Users can interact with the webapp via searching for coffee shop businesses, or writing reviews on a specific coffee shop's business page.
 
 ## [Feature List](https://github.com/Kxvin1/filter/wiki/Feature-List)
 List of features needed for the minimum viable product
