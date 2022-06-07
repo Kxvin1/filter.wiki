@@ -52,7 +52,7 @@
 - Users can:
   - Read (get/view) all images on a specific Business' page (all roles)
   - Create (add) a images on a Business on Specific Business Page (all roles)
-  - Delete an image they have posted on a Specific Business Page ('Admin' roles or the user that uploaded that image only)
+  - Delete an image they have posted on a Specific Business Page ('Admin' roles only)
 
 ### Bonus
 - S3 upload for Business images
