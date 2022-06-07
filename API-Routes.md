@@ -24,5 +24,5 @@
 - Logged in users can create, read, or delete their Images
 - Users can only view their own Bookings and cannot view other users' Images
   - `GET /api/businesses/<int:business_id/images`
-  - `POST /api/images/new`
+  - `POST /api/images/upload`
   - `DELETE /api/images/delete/<int:image_id>`
